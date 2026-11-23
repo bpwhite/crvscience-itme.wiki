@@ -24,6 +24,8 @@
 ## Preprints & Documentation
 - Preprint PDF: `Preprints/crv-science-public-apps-network.pdf`
 - Preprint PDF: `Preprints/itme-planetary-biosphere-evolution.pdf`
+- Doc: `docs/SCIENTIFIC_METHODS.md`
+- Doc: `docs/USER_GUIDE.md`
 
 ## Standard Build & Test
 ```bash
