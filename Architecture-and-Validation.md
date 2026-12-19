@@ -15,6 +15,7 @@
 - `src/organisms.rs`
 - `src/phylogeny.rs`
 - `src/regimes.rs`
+- `src/selection.rs`
 - `src/spatial.rs`
 - `src/thermo.rs`
 
