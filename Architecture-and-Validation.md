@@ -5,6 +5,7 @@
 
 ## Source Modules (`src/`)
 - `src/console.rs`
+- `src/criticality.rs`
 - `src/engine.rs`
 - `src/geometry.rs`
 - `src/gui.rs`
@@ -15,6 +16,7 @@
 - `src/phylogeny.rs`
 - `src/regimes.rs`
 - `src/spatial.rs`
+- `src/thermo.rs`
 
 ## Test Suites (`tests/`)
 - `tests/headless_and_geometry.rs`
