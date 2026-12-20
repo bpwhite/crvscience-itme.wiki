@@ -10,6 +10,7 @@
 - `src/geometry.rs`
 - `src/gui.rs`
 - `src/lib.rs`
+- `src/macroevo.rs`
 - `src/main.rs`
 - `src/model.rs`
 - `src/organisms.rs`
